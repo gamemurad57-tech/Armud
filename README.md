@@ -36,7 +36,7 @@ Info
 
 
 
-<h1>Sənin Adın</h1>
+<h1>Aşağıya bax</h1>
 <p>Salam! Mənim sosial şəbəkələrim 👇</p>
 
 <a href="https://www.tiktok.com/@armudedit" target="_blank">TikTok</a>
